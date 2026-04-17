@@ -1,0 +1,5 @@
+# Default ignored files
+/../../django /.idea/shelf/
+/../../django /.idea/workspace.xml
+# Editor-based HTTP Client requests
+/../../django /.idea/httpRequests/

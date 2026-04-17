@@ -1,0 +1,4 @@
+ali ,90
+vali ,100
+momin ,80
+

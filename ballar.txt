@@ -1,0 +1,5 @@
+Ali,90
+Vali,75
+Hasan,60
+Zarina,85
+Olim,70
